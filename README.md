@@ -2,7 +2,7 @@
 
 # NehraXterm downloads
 
-Official installers of **NehraXterm**, a remote access and server-management tool by [Nehra Classes](https://www.nehraclasses.in/) for Windows, Linux and macOS. It is free for personal use and for learning.
+Official installers of **NehraXterm**, a remote access and server-management tool by [Nehra Classes](https://www.nehraclasses.in/) for Windows, Linux, macOS and Android. It is free for personal use and for learning.
 
 **[Download from the website](https://www.nehraclasses.in/nehra-xterm/)** or see [all releases](https://github.com/nehraclasses/NehraXterm-Releases/releases).
 
@@ -18,6 +18,9 @@ This repository holds the installers, release notes and known limitations. It do
 | Fedora, AlmaLinux and other RPM systems | `...x86_64.rpm` |
 | macOS, Apple Silicon | `..._aarch64.dmg` |
 | macOS, Intel | `..._x64.dmg` |
+| Android 7.0 or newer | `NehraXterm-Android-v....apk` |
+
+Releases for computers are called `v1.2.3`, releases for Android `android-v1.2.3`. The two have their own version numbers.
 
 The files ending in `.sig`, `.app.tar.gz` and `latest.json` are for the built-in updater. You do not need to download them.
 
