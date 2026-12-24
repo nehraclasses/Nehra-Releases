@@ -8,6 +8,12 @@ Official installers of **NehraXterm**, a remote access and server-management too
 
 This repository holds the installers, release notes and known limitations. It does not contain the source code. The "Source code" files that GitHub adds to every release contain only this page, the logo and the licence.
 
+## Demo video
+
+[![NehraXterm demo video](https://img.youtube.com/vi/RM-unL3pU4c/hqdefault.jpg)](https://youtu.be/RM-unL3pU4c)
+
+[Watch the demo on YouTube](https://youtu.be/RM-unL3pU4c)
+
 ## Which file do I need?
 
 | System | File |
