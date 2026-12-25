@@ -4,7 +4,7 @@
 
 Official installers of **NehraXterm**, a remote access and server-management tool by [Nehra Classes](https://www.nehraclasses.in/) for Windows, Linux, macOS and Android. It is free for personal use and for learning.
 
-**[Download from the website](https://www.nehraclasses.in/nehra-xterm/)** or see [all releases](https://github.com/nehraclasses/NehraXterm-Releases/releases).
+**[Download from the website](https://www.nehraclasses.in/nehra-xterm/)** or see [all releases](https://github.com/nehraclasses/Nehra-Releases/releases).
 
 This repository holds the installers, release notes and known limitations. It does not contain the source code. The "Source code" files that GitHub adds to every release contain only this page, the logo and the licence.
 
@@ -53,7 +53,7 @@ Windows may show a SmartScreen message for new programs. Continue only if you do
 
 ## Help
 
-- Report a problem: [open an issue](https://github.com/nehraclasses/NehraXterm-Releases/issues). Do not post passwords, keys or server addresses.
+- Report a problem: [open an issue](https://github.com/nehraclasses/Nehra-Releases/issues). Do not post passwords, keys or server addresses.
 - Email: nehraclasses@gmail.com
 - Telegram: [t.me/NehraClasses](https://t.me/NehraClasses/)
 
